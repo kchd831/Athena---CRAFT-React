@@ -103,6 +103,13 @@ export const Sidebar = () => {
                 <Key size={14} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-600" />
                 <input
                   type="password"
+                  name="craft-api-key"
+                  autoComplete="off"
+                  autoCapitalize="off"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  data-lpignore="true"
+                  data-1p-ignore="true"
                   value={apiKey}
                   onChange={(e) => setApiKey(e.target.value)}
                   onKeyDown={() => touchActive()}
@@ -165,4 +172,3 @@ export const Sidebar = () => {
     </aside>
   );
 };
-
